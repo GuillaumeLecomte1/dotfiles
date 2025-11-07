@@ -1,0 +1,185 @@
+# ╔════════════════════════════════════════════════════════════════════════════╗
+# ║                    GHOSTTY CONFIGURATION ÉLÉGANTE                           ║
+# ║                   Optimisée pour productivité & style                       ║
+# ╚════════════════════════════════════════════════════════════════════════════╝
+
+# ═══════════════════════════════════════════════════════════════════════════════
+# ━━━ APPARENCE & TYPOGRAPHIE ━━━
+# ═══════════════════════════════════════════════════════════════════════════════
+
+# Police - JetBrains Mono avec hinting optimal
+font-family = JetBrains Mono
+font-size = 12
+font-feature = ss01
+font-feature = ss02
+# font-feature = liga  # Décommenter pour les ligatures
+
+# Rendu - Anti-aliasing lissé pour une meilleure lisibilité
+font-thicken = true
+
+# Curseur avancé
+cursor-style = block
+cursor-style-blink = true
+cursor-opacity = 0.9
+
+# ═══════════════════════════════════════════════════════════════════════════════
+# ━━━ THÈME DRACULA VIOLET AMÉLIORÉ ━━━
+# ═══════════════════════════════════════════════════════════════════════════════
+
+# Fond dégradé moderne
+background = 0f0f23
+background-opacity = 0.95
+foreground = f8f8f2
+
+# Palette Dracula complète + accents violets
+palette = 0=#21222c
+palette = 1=#ff5555
+palette = 2=#50fa7b
+palette = 3=#f1fa8c
+palette = 4=#8be9fd
+palette = 5=#bd93f9
+palette = 6=#8be9fd
+palette = 7=#f8f8f2
+palette = 8=#44475a
+palette = 9=#ff6e6e
+palette = 10=#69ff94
+palette = 11=#ffffa5
+palette = 12=#a4ffff
+palette = 13=#d6acff
+palette = 14=#a4ffff
+palette = 15=#ffffff
+
+# Couleurs UI - Dracula + violet vibrant
+selection-background = 7c54d8
+selection-foreground = f8f8f2
+selection-opacity = 0.8
+cursor-text = f8f8f2
+cursor-color = 8be9fd
+
+# Couleurs pour différents types de texte
+# (utilisées par la shell integration)
+hint-text-style = foreground
+hint-text-background-style = background
+
+# ═══════════════════════════════════════════════════════════════════════════════
+# ━━━ FENÊTRE ━━━
+# ═══════════════════════════════════════════════════════════════════════════════
+
+# Décoration
+window-decoration = auto
+title-bar = gtk
+title = Ghostty
+
+# Dimensions
+window-height = 40
+window-width = 120
+
+# Padding intérieur pour plus d'espace
+window-padding-x = 8
+window-padding-y = 8
+window-padding-color = 0f0f23
+
+# Bordures douces
+window-vsync = true
+
+# ═══════════════════════════════════════════════════════════════════════════════
+# ━━━ TABULATION & MULTIPLEXING ━━━
+# ═══════════════════════════════════════════════════════════════════════════════
+
+# Onglets élégants avec fermeture facile
+tab-title-style = full
+tab-title-template = {{ .Title }}
+
+# Afficher les onglets
+tabs = true
+
+# ═══════════════════════════════════════════════════════════════════════════════
+# ━━━ COMPORTEMENT & PRODUCTIVITÉ ━━━
+# ═══════════════════════════════════════════════════════════════════════════════
+
+# Copie intelligente
+copy-on-select = true
+auto-copy-to-clipboard = true
+
+# Historique avancé
+scrollback-limit = 50000
+scrollback-multiplier = 3.0
+
+# Confirmations
+confirm-close-surface = false
+
+# Réduire au clic (minimiser sur clic du titre)
+minimize-to-tray = true
+
+# Partage des presse-papiers système
+clipboard-read = allow
+clipboard-write = allow
+
+# ═══════════════════════════════════════════════════════════════════════════════
+# ━━━ SHELL INTEGRATION ━━━
+# ═══════════════════════════════════════════════════════════════════════════════
+
+# Détection automatique du shell
+shell-integration = detect
+
+# Commande de shell personnalisée (optionnel)
+# shell = /bin/zsh
+
+# ═══════════════════════════════════════════════════════════════════════════════
+# ━━━ WAYLAND ━━━
+# ═══════════════════════════════════════════════════════════════════════════════
+
+# Optimisation native pour Wayland
+window-decoration = auto
+
+# Rendu optimisé
+# fullscreen = false
+
+# ═══════════════════════════════════════════════════════════════════════════════
+# ━━━ KEYBINDINGS PERSONNALISÉS ━━━
+# ═══════════════════════════════════════════════════════════════════════════════
+
+# Ouvrir nouvel onglet
+keybind = super+t=new_tab
+
+# Fermer onglet
+keybind = super+w=close_surface
+
+# Naviguer entre onglets
+keybind = super+tab=next_tab
+keybind = super+shift+tab=previous_tab
+
+# Splits (si supportés)
+keybind = super+d=new_split:right
+keybind = super+shift+d=new_split:down
+
+# Copier/Coller
+keybind = super+c=copy
+keybind = super+v=paste
+
+# Focus sur onglet spécifique
+keybind = super+1=goto_tab:1
+keybind = super+2=goto_tab:2
+keybind = super+3=goto_tab:3
+keybind = super+4=goto_tab:4
+keybind = super+5=goto_tab:5
+keybind = super+6=goto_tab:6
+keybind = super+7=goto_tab:7
+keybind = super+8=goto_tab:8
+keybind = super+9=goto_tab:9
+
+# Zoom
+keybind = super+equal=increase_font_size:1
+keybind = super+minus=decrease_font_size:1
+keybind = super+0=reset_font_size
+
+# ═══════════════════════════════════════════════════════════════════════════════
+# ━━━ PERFORMANCE ━━━
+# ═══════════════════════════════════════════════════════════════════════════════
+
+# Animations fluides
+window-vsync = true
+
+# Économie d'énergie (adaptative)
+# Décommenter pour économiser les ressources
+# background-opacity = 0.9

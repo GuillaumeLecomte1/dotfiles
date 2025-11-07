@@ -1,0 +1,51 @@
+# Fichiers système
+.DS_Store
+.AppleDouble
+.LSOverride
+*.swp
+*.swo
+*~
+.netrwhist
+
+# Fichiers IDE
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Fichiers sensibles (à ne pas commiter)
+.env
+.env.local
+.credentials
+secrets/
+*.key
+*.pem
+
+# Caches
+.cache/
+*.cache
+
+# Logs
+*.log
+
+# Backups
+*~
+*.backup
+*.bak
+dotfiles-backup-*/
+
+# OS spécifiques
+Thumbs.db
+.Spotlight-V100
+.Trashes
+._.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node.js
+node_modules/
+npm-debug.log
